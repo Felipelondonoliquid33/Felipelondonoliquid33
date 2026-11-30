@@ -50,6 +50,7 @@ I lead digital product and AI delivery from commercial discovery through verifie
 
 - **Delivery:** Deployed an **Azure AI Foundry** agent connected to SharePoint and Teams for sales enablement — reducing support queries by **60%** across the AI-supported knowledge ecosystem.
 - **Scale & Adoption:** Designed an AI-assisted instructional-design audit pipeline across **~40 courses** (20 refined with SMEs, 17 co-created programs), increased course completion by **+40%** via gamified microlearning, and built **Blackboard Nexus** (Python + Blackboard REST API).
+- **Explore Blueprint:** [`ai-enablement-nexus-blueprint`](https://github.com/Felipelondonoliquid33/ai-enablement-nexus-blueprint)
 
 </details>
 
@@ -59,6 +60,7 @@ I lead digital product and AI delivery from commercial discovery through verifie
 
 - **Praxuz Campus:** Delivered production Moodle 5.2+ campus + WooCommerce storefront connection with SSO; custom theme audit verified **0 WCAG AA contrast issues across 26 light/dark pages**.
 - **Pacifista Recovery:** Restored **4,229 publications** after server and backup loss, preserved historical URLs, built a searchable Memory Center, and delivered **11 newsroom tutorials** enabling full editorial independence.
+- **Explore Case Study:** [`pacifista-digital-recovery-case-study`](https://github.com/Felipelondonoliquid33/pacifista-digital-recovery-case-study)
 
 </details>
 
@@ -71,6 +73,8 @@ I lead digital product and AI delivery from commercial discovery through verifie
 | **[`sigil-product-os`](https://github.com/Felipelondonoliquid33/sigil-product-os)** | AI Product Delivery | 5-Pulse liquid methodology, `SKILL.md` for AI agents, Signal Brief & Bet Pitch templates. |
 | **[`edtech-rag-tutor-blueprint`](https://github.com/Felipelondonoliquid33/edtech-rag-tutor-blueprint)** | Production RAG | Architecture, read-only security posture, and 35-scenario eval governance from Praxuz AI Tutor. |
 | **[`lms-ai-suite-architecture`](https://github.com/Felipelondonoliquid33/lms-ai-suite-architecture)** | Open LMS Protocol | LMS-agnostic LTI 1.3 + xAPI 2.0 + multi-tenant AI learning suite blueprint. |
+| **[`ai-enablement-nexus-blueprint`](https://github.com/Felipelondonoliquid33/ai-enablement-nexus-blueprint)** | Enterprise AI Enablement | AI course auditor (~40 courses), Nexus REST automation, Azure AI Foundry (-60% queries). |
+| **[`pacifista-digital-recovery-case-study`](https://github.com/Felipelondonoliquid33/pacifista-digital-recovery-case-study)** | Crisis Delivery | 4,229 publications restored, searchable Memory Center, 11 newsroom guides. |
 | **[`sigil.labs-agency`](https://github.com/Felipelondonoliquid33/sigil.labs-agency)** | Agency Platform | Production web platform for Sigil Labs (`sigillabs.agency`). |
 | **[`synapsisacademy`](https://github.com/Felipelondonoliquid33/synapsisacademy)** | EdTech Product Concept | Bilingual AI-powered virtual learning academy showcase. |
 
