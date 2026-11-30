@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Felipe Londoño Humar — AI Product Manager &amp; AI Product Delivery Lead" width="100%" />
+  <img src="https://raw.githubusercontent.com/Felipelondonoliquid33/Felipelondonoliquid33/main/assets/hero-banner.svg?v=2" alt="Felipe Londoño Humar — AI Product Manager &amp; AI Product Delivery Lead" width="100%" />
   <br/><br/>
   <a href="https://www.linkedin.com/in/felipe-londo%C3%B1o-humar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.sigillabs.agency"><img src="https://img.shields.io/badge/Sigil_Labs-Agency-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Sigil Labs" /></a>
@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="./assets/impact-metrics.svg" alt="Verified Production Impact Metrics" width="100%" />
+<img src="https://raw.githubusercontent.com/Felipelondonoliquid33/Felipelondonoliquid33/main/assets/impact-metrics.svg?v=2" alt="Verified Production Impact Metrics" width="100%" />
 
 ---
 
@@ -17,7 +17,7 @@
 
 I lead digital product and AI delivery from commercial discovery through verified production releases. My operating framework, **[`sigil-product-os`](https://github.com/Felipelondonoliquid33/sigil-product-os)**, separates **Product & Delivery Governance** from **Engineering Execution** (`hola-ai` XP/TDD) so every release is scoped by fixed appetite, de-risked by Pre-Mortems, and verified end-to-end before handoff.
 
-<img src="./assets/sigil-pulses.svg" alt="Sigil Product OS — 5 Liquid Pulses" width="100%" />
+<img src="https://raw.githubusercontent.com/Felipelondonoliquid33/Felipelondonoliquid33/main/assets/sigil-pulses.svg?v=2" alt="Sigil Product OS — 5 Liquid Pulses" width="100%" />
 
 ---
 
