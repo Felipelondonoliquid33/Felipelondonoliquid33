@@ -1,57 +1,81 @@
 <div align="center">
-
-# Felipe Londoño Humar
-
-**AI Product Manager · AI Product Delivery Lead · EdTech & LMS Ecosystems**
-
-*From discovery and commercial validation to production AI systems — governed by outcomes, quality gates, and human-in-the-loop discipline.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe_Londoño_Humar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-londo%C3%B1o-humar/)
-[![Sigil Labs](https://img.shields.io/badge/Sigil_Labs-sigillabs.agency-111827?style=flat-square)](https://www.sigillabs.agency)
-[![CertiProf AIGPC](https://img.shields.io/badge/Certified-AI_Governance_Professional_(AIGPC™)-1F6FEB?style=flat-square)](https://www.linkedin.com/in/felipe-londo%C3%B1o-humar/)
-
+  <img src="./assets/hero-banner.svg" alt="Felipe Londoño Humar — AI Product Manager &amp; AI Product Delivery Lead" width="100%" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/felipe-londo%C3%B1o-humar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.sigillabs.agency"><img src="https://img.shields.io/badge/Sigil_Labs-Agency-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Sigil Labs" /></a>
+  <a href="https://github.com/Felipelondonoliquid33/sigil-product-os"><img src="https://img.shields.io/badge/Framework-Sigil_Product_OS-0EA5E9?style=for-the-badge" alt="Sigil Product OS" /></a>
+  <a href="https://www.linkedin.com/in/felipe-londo%C3%B1o-humar/"><img src="https://img.shields.io/badge/CertiProf-AIGPC™_Certified-10B981?style=for-the-badge" alt="AIGPC Certified" /></a>
 </div>
 
----
+<br/>
 
-### How I Deliver AI Products
-
-I bridge **business, product, engineering, QA, and customers** — turning ambiguous needs into scoped bets, verifiable acceptance criteria, automated quality gates, and working releases in production.
-
-My operating framework, **[Sigil Product OS](https://github.com/Felipelondonoliquid33/sigil-product-os)**, separates **Product & Delivery Governance** from **Engineering Execution** (`hola-ai` XP/TDD) so teams and solo operators ship fast without falling into unstructured *vibe coding*:
-
-```mermaid
-flowchart LR
-  P1["1. Signal & Sell<br/>Problem, market & validation"] --> P2["2. Shape & Bet<br/>Fixed appetite, PRD & Pre-Mortem"]
-  P2 --> P3["3. Build (hola-ai)<br/>backlog → story (G/W/T) → TDD pair"]
-  P3 --> P4["4. Ship & Demo<br/>Live production & value demo"]
-  P4 --> P5["5. Measure & Loop<br/>Outcomes: Scale, Iterate or Cut"]
-  P5 -.-> P2
-```
+<img src="./assets/impact-metrics.svg" alt="Verified Production Impact Metrics" width="100%" />
 
 ---
 
-### Production Evidence & Selected Work
+### Operating Model — Liquid AI Product Delivery
 
-| Initiative | Domain | Production / Delivery Evidence | Repository / Status |
-|---|---|---|---|
-| **[Sigil Product OS](https://github.com/Felipelondonoliquid33/sigil-product-os)** | AI Product Delivery | 5-Pulse liquid delivery methodology integrating outcome roadmaps, Shape Up bets, pre-mortem risk analysis, and `hola-ai` XP/TDD handoff. | Public Framework |
-| **[EdTech RAG AI Tutor Blueprint](https://github.com/Felipelondonoliquid33/edtech-rag-tutor-blueprint)** | Production RAG · EdTech | Architecture & delivery case study from **Praxuz AI Tutor**: read-only, non-root Docker microservice; multimedia RAG KB (156 docs, 113 videos, 11 PDFs, 600 annotated screenshots); **35/35 operational evals passing**; **2.2s avg latency**; zero write credentials to LMS/CMS. | Public Blueprint (client code private) |
-| **[LMS-Agnostic AI Learning Suite](https://github.com/Felipelondonoliquid33/lms-ai-suite-architecture)** | LMS · LTI 1.3 · xAPI 2.0 | LMS-agnostic AI learning protocol (LTI 1.3 + xAPI 2.0, validated on Moodle 5.2+) with zero LMS core edits: multi-tenant PostgreSQL, Socratic AI Tutor with privacy-aware cloud/local routing, SME Authoring Copilot with human approval & GIFT export. | Public Architecture (code repo private) |
-| **Blackboard Sales Enablement** | Enterprise AI · LMS | Deployed Azure AI Foundry agent connected to SharePoint & Teams (**60% reduction in support queries** across the AI-supported knowledge ecosystem); AI-assisted audit of ~40 courses; **+40% completion** via gamified microlearning. | Enterprise (2024–2026) |
-| **Praxuz Digital Campus & Pacifista** | LMS · Web Recovery | Moodle 5.2+ & WooCommerce SSO campus (**0 WCAG AA contrast issues** across 26 light/dark pages); Pacifista recovery of **4,229 publications** with searchable Memory Center and 11 newsroom tutorials. | Client Production (Sigil Labs) |
+I lead digital product and AI delivery from commercial discovery through verified production releases. My operating framework, **[`sigil-product-os`](https://github.com/Felipelondonoliquid33/sigil-product-os)**, separates **Product & Delivery Governance** from **Engineering Execution** (`hola-ai` XP/TDD) so every release is scoped by fixed appetite, de-risked by Pre-Mortems, and verified end-to-end before handoff.
+
+<img src="./assets/sigil-pulses.svg" alt="Sigil Product OS — 5 Liquid Pulses" width="100%" />
 
 ---
 
-### Core Capabilities
+### Interactive Production Case Studies *(click to expand)*
 
-- **Product & Delivery Governance:** AI Product Delivery, Outcome Roadmaps, Shape Up Appetite Scoping, Backlog Slicing, Given/When/Then Acceptance Criteria, Pre-Mortem Risk Analysis, Automated Quality Gates, Human-in-the-Loop Reviews.
-- **AI & Agentic Workflows:** Production RAG Architecture, Operational Evals, AI Governance (AIGPC™), Azure AI Foundry, Copilot Studio, Model Routing, MCP, Privacy-Aware Cloud/Local Inference.
-- **EdTech & Open Standards:** Moodle 5.2+, Blackboard Ultra, LTI 1.3 Advantage, xAPI 2.0, Moodle GIFT, REST APIs, Multi-Tenant PostgreSQL, WCAG 2.2 AA Accessibility.
-- **Commercial & Customer Alignment:** Consultative Sales, Solutions Engineering, Discovery, Live Executive Demos, Sales Enablement, Adoption & Handover.
+<details open>
+<summary><strong>1. Production RAG AI Tutor — Praxuz Microservice</strong> &nbsp;<code>Docker · Non-Root · Read-Only · 35/35 Evals · 2.2s Latency</code></summary>
+<br/>
+
+- **Problem:** Deliver grounded, fast learner and staff support over a live EdTech campus without risking write access to production Moodle/WordPress systems.
+- **Architecture:** Isolated, read-only, non-root Docker microservice backed by OpenRouter over a multimedia RAG knowledge base (**156 documents, 113 videos, 11 PDFs, 600 annotated screenshots**). Zero Docker socket exposure; zero LMS/CMS write credentials.
+- **Verified Delivery Gate:** **35/35 operational evaluation scenarios passing** at **2.2s average latency**, deployed live on VPS for stakeholder demo and handoff.
+- **Explore Blueprint:** [`edtech-rag-tutor-blueprint`](https://github.com/Felipelondonoliquid33/edtech-rag-tutor-blueprint)
+
+</details>
+
+<details>
+<summary><strong>2. LMS-Agnostic AI Learning Suite Protocol</strong> &nbsp;<code>LTI 1.3 Advantage · xAPI 2.0 · Multi-Tenant PostgreSQL · Cloud / Ollama</code></summary>
+<br/>
+
+- **Problem:** Modernize LMS learning experiences with adaptive AI without modifying fragile LMS core code or locking institutions into a single vendor.
+- **Architecture:** Open-standards protocol (**LTI 1.3 Advantage + xAPI 2.0**) validated first on Moodle 5.2+ and designed for Blackboard, Canvas, D2L, and B2B portals. Includes Socratic AI guardrails, SME human-in-the-loop authoring, multi-tenant isolation, and switchable cloud/local (Ollama) inference.
+- **Explore Architecture:** [`lms-ai-suite-architecture`](https://github.com/Felipelondonoliquid33/lms-ai-suite-architecture) *(implementation repo kept private)*
+
+</details>
+
+<details>
+<summary><strong>3. Enterprise AI Enablement — Blackboard</strong> &nbsp;<code>Azure AI Foundry · SharePoint · Teams · -60% Support Queries</code></summary>
+<br/>
+
+- **Delivery:** Deployed an **Azure AI Foundry** agent connected to SharePoint and Teams for sales enablement — reducing support queries by **60%** across the AI-supported knowledge ecosystem.
+- **Scale & Adoption:** Designed an AI-assisted instructional-design audit pipeline across **~40 courses** (20 refined with SMEs, 17 co-created programs), increased course completion by **+40%** via gamified microlearning, and built **Blackboard Nexus** (Python + Blackboard REST API).
+
+</details>
+
+<details>
+<summary><strong>4. Production Campus &amp; Digital Recovery — Praxuz &amp; Pacifista (Sigil Labs)</strong> &nbsp;<code>Moodle 5.2+ · WooCommerce SSO · 0 WCAG AA · 4,229 Restored Articles</code></summary>
+<br/>
+
+- **Praxuz Campus:** Delivered production Moodle 5.2+ campus + WooCommerce storefront connection with SSO; custom theme audit verified **0 WCAG AA contrast issues across 26 light/dark pages**.
+- **Pacifista Recovery:** Restored **4,229 publications** after server and backup loss, preserved historical URLs, built a searchable Memory Center, and delivered **11 newsroom tutorials** enabling full editorial independence.
+
+</details>
+
+---
+
+### Featured Public Repositories
+
+| Repository | Focus | What You'll Find |
+|---|---|---|
+| **[`sigil-product-os`](https://github.com/Felipelondonoliquid33/sigil-product-os)** | AI Product Delivery | 5-Pulse liquid methodology, `SKILL.md` for AI agents, Signal Brief & Bet Pitch templates. |
+| **[`edtech-rag-tutor-blueprint`](https://github.com/Felipelondonoliquid33/edtech-rag-tutor-blueprint)** | Production RAG | Architecture, read-only security posture, and 35-scenario eval governance from Praxuz AI Tutor. |
+| **[`lms-ai-suite-architecture`](https://github.com/Felipelondonoliquid33/lms-ai-suite-architecture)** | Open LMS Protocol | LMS-agnostic LTI 1.3 + xAPI 2.0 + multi-tenant AI learning suite blueprint. |
+| **[`sigil.labs-agency`](https://github.com/Felipelondonoliquid33/sigil.labs-agency)** | Agency Platform | Production web platform for Sigil Labs (`sigillabs.agency`). |
+| **[`synapsisacademy`](https://github.com/Felipelondonoliquid33/synapsisacademy)** | EdTech Product Concept | Bilingual AI-powered virtual learning academy showcase. |
 
 ---
 
 <div align="center">
-  <sub>Bogotá, Colombia · Bilingual (English C2 / Spanish Native) · Open to AI Product Manager, AI Project Manager & AI Delivery Lead roles</sub>
+  <sub><strong>Bogotá, Colombia</strong> · Bilingual (English C2 / Spanish Native) · AI Product Manager · AI Project Manager · AI Delivery Lead</sub>
 </div>
