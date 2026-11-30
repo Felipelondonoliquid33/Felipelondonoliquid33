@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" role="img" aria-label="Verified Production Impact Metrics">
+  <defs>
+    <style>
+      .t-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g>
+    <rect x="0" y="6" width="228" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#34D399" font-size="11" font-weight="700" letter-spacing="0.7" class="t-mono">PRODUCTION RAG</text>
+    <text x="18" y="68" fill="#F8FAFC" font-size="26" font-weight="800" class="t-sans">35/35 Evals</text>
+    <text x="18" y="90" fill="#94A3B8" font-size="12" class="t-sans">2.2s avg latency · read-only</text>
+
+    <rect x="243" y="6" width="228" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="261" y="34" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="0.7" class="t-mono">ENTERPRISE AI</text>
+    <text x="261" y="68" fill="#F8FAFC" font-size="26" font-weight="800" class="t-sans">-60% Queries</text>
+    <text x="261" y="90" fill="#94A3B8" font-size="12" class="t-sans">Azure AI Foundry · Blackboard</text>
+
+    <rect x="486" y="6" width="228" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="504" y="34" fill="#FBBF24" font-size="11" font-weight="700" letter-spacing="0.7" class="t-mono">LEARNING IMPACT</text>
+    <text x="504" y="68" fill="#F8FAFC" font-size="26" font-weight="800" class="t-sans">+40% Completion</text>
+    <text x="504" y="90" fill="#94A3B8" font-size="12" class="t-sans">Gamified microlearning · 40 audits</text>
+
+    <rect x="729" y="6" width="228" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="747" y="34" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="0.7" class="t-mono">DIGITAL RECOVERY</text>
+    <text x="747" y="68" fill="#F8FAFC" font-size="26" font-weight="800" class="t-sans">4,229 Articles</text>
+    <text x="747" y="90" fill="#94A3B8" font-size="12" class="t-sans">Pacifista Memory Center · 11 guides</text>
+
+    <rect x="972" y="6" width="228" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="990" y="34" fill="#34D399" font-size="11" font-weight="700" letter-spacing="0.7" class="t-mono">ACCESSIBILITY QA</text>
+    <text x="990" y="68" fill="#F8FAFC" font-size="26" font-weight="800" class="t-sans">0 WCAG AA</text>
+    <text x="990" y="90" fill="#94A3B8" font-size="12" class="t-sans">Issues across 26 light/dark pages</text>
+  </g>
+</svg>
