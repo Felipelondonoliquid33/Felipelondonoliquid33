@@ -13,6 +13,21 @@
 
 ---
 
+### About Me
+
+- **AI Product Manager & AI Product Delivery Lead** translating business and learner needs into scoped bets, clear acceptance criteria, automated quality gates, and working production releases.
+- **Production AI & Agentic Systems:** shipping grounded Hybrid RAG microservices (BM25 + dense vector embeddings), operational eval suites, and enterprise AI enablement agents (Azure AI Foundry / Copilot Studio).
+- **EdTech & Open LMS Ecosystems:** deep domain leadership across Moodle 5.2+, Blackboard Ultra, LTI 1.3 Advantage, xAPI 2.0, and WCAG 2.2 AA accessibility — without touching LMS core code.
+- **Commercial & Solutions DNA:** background in consultative sales, technical discovery, live executive demos, cloud cost modeling, RFPs, and adoption handover.
+- **Governance-First Delivery:** **CertiProf AIGPC™** certified; working fluency across Python, TypeScript, SQL, Docker, and CI gates to keep technical tradeoffs legible between business, engineering, QA, and customers.
+
+### Stack & Capabilities
+
+<img src="https://raw.githubusercontent.com/Felipelondonoliquid33/Felipelondonoliquid33/main/assets/tech-stack.svg?v=1" alt="Capabilities and Tech Stack — AI, Product Governance, EdTech, Frontend, Data/Cloud, Solutions Engineering" width="100%" />
+
+
+---
+
 ### Operating Model — Liquid AI Product Delivery
 
 I lead digital product and AI delivery from commercial discovery through verified production releases. My operating framework, **[`sigil-product-os`](https://github.com/Felipelondonoliquid33/sigil-product-os)**, separates **Product & Delivery Governance** from **Engineering Execution** (`hola-ai` XP/TDD) so every release is scoped by fixed appetite, de-risked by Pre-Mortems, and verified end-to-end before handoff.
