@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 342" width="1200" height="342" role="img" aria-label="Felipe Londoño Humar — Capabilities and Tech Stack">
+  <defs>
+    <style>
+      .t-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g transform="translate(0, 10)">
+  <rect width="386" height="152" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="16" y="16" width="32" height="3.5" rx="1.75" fill="#34D399"/>
+  <text x="16" y="38" fill="#34D399" font-size="11" font-weight="700" letter-spacing="0.8" class="t-mono">AI &amp; AGENTIC SYSTEMS</text>
+  <rect x="16" y="52" width="182" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="107.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Hybrid RAG (BM25+Vectors)</text>
+  <rect x="205" y="52" width="124" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="267.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Azure AI Foundry</text>
+  <rect x="16" y="82" width="111" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="71.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Copilot Studio</text>
+  <rect x="134" y="82" width="91" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="179.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Claude Code</text>
+  <rect x="232" y="82" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="263.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">MCP</text>
+  <rect x="16" y="112" width="85" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="58.5" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">OpenRouter</text>
+  <rect x="108" y="112" width="111" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="163.5" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Ollama (Local)</text>
+  <rect x="226" y="112" width="111" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="281.5" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Eval-Driven QA</text>
+</g><g transform="translate(407, 10)">
+  <rect width="386" height="152" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="16" y="16" width="32" height="3.5" rx="1.75" fill="#38BDF8"/>
+  <text x="16" y="38" fill="#38BDF8" font-size="11" font-weight="700" letter-spacing="0.8" class="t-mono">PRODUCT &amp; DELIVERY GOVERNANCE</text>
+  <rect x="16" y="52" width="124" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="78.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Sigil Product OS</text>
+  <rect x="147" y="52" width="72" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="183.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Shape Up</text>
+  <rect x="226" y="52" width="124" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="288.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Outcome Roadmaps</text>
+  <rect x="16" y="82" width="85" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="58.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Pre-Mortem</text>
+  <rect x="108" y="82" width="124" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="170.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">hola-ai (XP+TDD)</text>
+  <rect x="239" y="82" width="91" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="284.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">BDD (G/W/T)</text>
+  <rect x="16" y="112" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="47.0" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">AIGPC™</text>
+  <rect x="85" y="112" width="98" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="134.0" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Azure DevOps</text>
+</g><g transform="translate(814, 10)">
+  <rect width="386" height="152" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="16" y="16" width="32" height="3.5" rx="1.75" fill="#A78BFA"/>
+  <text x="16" y="38" fill="#A78BFA" font-size="11" font-weight="700" letter-spacing="0.8" class="t-mono">EDTECH &amp; OPEN LMS STANDARDS</text>
+  <rect x="16" y="52" width="91" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="61.5" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Moodle 5.2+</text>
+  <rect x="114" y="52" width="124" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="176.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Blackboard Ultra</text>
+  <rect x="16" y="82" width="130" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="81.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">LTI 1.3 Advantage</text>
+  <rect x="153" y="82" width="72" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="189.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">xAPI 2.0</text>
+  <rect x="232" y="82" width="91" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="277.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Moodle GIFT</text>
+  <rect x="16" y="112" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="47.0" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">H5P</text>
+  <rect x="85" y="112" width="91" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="130.5" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">WCAG 2.2 AA</text>
+  <rect x="183" y="112" width="91" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="228.5" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Edwiser SSO</text>
+</g><g transform="translate(0, 180)">
+  <rect width="386" height="152" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="16" y="16" width="32" height="3.5" rx="1.75" fill="#FB7185"/>
+  <text x="16" y="38" fill="#FB7185" font-size="11" font-weight="700" letter-spacing="0.8" class="t-mono">FRONTEND, MOTION &amp; UX</text>
+  <rect x="16" y="52" width="65" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="48.5" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Next.js</text>
+  <rect x="88" y="52" width="72" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="124.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">React 19</text>
+  <rect x="167" y="52" width="85" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="209.5" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">TypeScript</text>
+  <rect x="259" y="52" width="98" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="308.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Tailwind CSS</text>
+  <rect x="16" y="82" width="78" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="55.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">shadcn/ui</text>
+  <rect x="101" y="82" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="132.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">GSAP</text>
+  <rect x="170" y="82" width="72" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="206.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Three.js</text>
+  <rect x="249" y="82" width="85" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="291.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Playwright</text>
+</g><g transform="translate(407, 180)">
+  <rect width="386" height="152" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="16" y="16" width="32" height="3.5" rx="1.75" fill="#FBBF24"/>
+  <text x="16" y="38" fill="#FBBF24" font-size="11" font-weight="700" letter-spacing="0.8" class="t-mono">DATA, BACKEND &amp; CLOUD OPS</text>
+  <rect x="16" y="52" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="47.0" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Python</text>
+  <rect x="85" y="52" width="169" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="169.5" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">PostgreSQL Multi-Tenant</text>
+  <rect x="261" y="52" width="111" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="316.5" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">SQLite + NumPy</text>
+  <rect x="16" y="82" width="130" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="81.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Docker (Non-Root)</text>
+  <rect x="153" y="82" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="184.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Caddy</text>
+  <rect x="222" y="82" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="253.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Redis</text>
+  <rect x="291" y="82" width="78" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="330.0" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">REST APIs</text>
+  <rect x="16" y="112" width="62" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="47.0" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">GitHub</text>
+</g><g transform="translate(814, 180)">
+  <rect width="386" height="152" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="16" y="16" width="32" height="3.5" rx="1.75" fill="#2DD4BF"/>
+  <text x="16" y="38" fill="#2DD4BF" font-size="11" font-weight="700" letter-spacing="0.8" class="t-mono">COMMERCIAL &amp; SOLUTIONS ENG.</text>
+  <rect x="16" y="52" width="137" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="84.5" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Consultative Sales</text>
+  <rect x="160" y="52" width="143" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="231.5" y="67.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Technical Discovery</text>
+  <rect x="16" y="82" width="117" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="74.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Executive Demos</text>
+  <rect x="140" y="82" width="143" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="211.5" y="97.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Cloud Cost Modeling</text>
+  <rect x="16" y="112" width="111" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="71.5" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">RFPs &amp; Tenders</text>
+  <rect x="134" y="112" width="124" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="196.0" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Sales Enablement</text>
+  <rect x="265" y="112" width="72" height="24" rx="6" fill="#162234" stroke="#263850" stroke-width="0.9"/>
+  <text x="301.0" y="127.5" text-anchor="middle" fill="#E2E8F0" font-size="10.8" font-weight="500" class="t-sans">Handover</text>
+</g>
+</svg>
