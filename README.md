@@ -24,12 +24,12 @@ I lead digital product and AI delivery from commercial discovery through verifie
 ### Interactive Production Case Studies *(click to expand)*
 
 <details open>
-<summary><strong>1. Production RAG AI Tutor — Praxuz Microservice</strong> &nbsp;<code>Docker · Non-Root · Read-Only · 35/35 Evals · 2.2s Latency</code></summary>
+<summary><strong>1. Production Hybrid RAG AI Tutor — Praxuz Microservice</strong> &nbsp;<code>BM25 + Vectors · MRR 0.458→0.597 · ~290ms Retrieval · 39 MiB RAM</code></summary>
 <br/>
 
 - **Problem:** Deliver grounded, fast learner and staff support over a live EdTech campus without risking write access to production Moodle/WordPress systems.
-- **Architecture:** Isolated, read-only, non-root Docker microservice backed by OpenRouter over a multimedia RAG knowledge base (**156 documents, 113 videos, 11 PDFs, 600 annotated screenshots**). Zero Docker socket exposure; zero LMS/CMS write credentials.
-- **Verified Delivery Gate:** **35/35 operational evaluation scenarios passing** at **2.2s average latency**, deployed live on VPS for stakeholder demo and handoff.
+- **Architecture (v1.1.0 Hybrid Upgrade):** Read-only, non-root Docker microservice (**39 MiB / 256 MiB RAM**) combining **BM25 lexical search + dense vector embeddings (`openai/text-embedding-3-small`)** stored in embedded **SQLite + NumPy** (**195 vectors** + multimedia tutorials). Zero Docker socket exposure; zero LMS/CMS write credentials; instant kill switch (`HYBRID_EMBEDDINGS=0`) with graceful fallback to BM25.
+- **Verified Production Metrics:** Holdout paraphrase Top-5 improved **6/12 → 9/12**, **MRR 0.458 → 0.597 (+30.3%)**, **42/42** coverage, **35/35** live baseline evals, **~290 ms** hybrid retrieval, **0 restarts**, formally handed over to client on Dec 1, 2026.
 - **Explore Blueprint:** [`edtech-rag-tutor-blueprint`](https://github.com/Felipelondonoliquid33/edtech-rag-tutor-blueprint)
 
 </details>
@@ -71,7 +71,7 @@ I lead digital product and AI delivery from commercial discovery through verifie
 | Repository | Focus | What You'll Find |
 |---|---|---|
 | **[`sigil-product-os`](https://github.com/Felipelondonoliquid33/sigil-product-os)** | AI Product Delivery | 5-Pulse liquid methodology, `SKILL.md` for AI agents, Signal Brief & Bet Pitch templates. |
-| **[`edtech-rag-tutor-blueprint`](https://github.com/Felipelondonoliquid33/edtech-rag-tutor-blueprint)** | Production RAG | Architecture, read-only security posture, and 35-scenario eval governance from Praxuz AI Tutor. |
+| **[`edtech-rag-tutor-blueprint`](https://github.com/Felipelondonoliquid33/edtech-rag-tutor-blueprint)** | Production Hybrid RAG | BM25 + dense vector embeddings (SQLite/NumPy, 195 vectors, MRR 0.458→0.597, ~290ms, 39 MiB RAM). |
 | **[`lms-ai-suite-architecture`](https://github.com/Felipelondonoliquid33/lms-ai-suite-architecture)** | Open LMS Protocol | LMS-agnostic LTI 1.3 + xAPI 2.0 + multi-tenant AI learning suite blueprint. |
 | **[`ai-enablement-nexus-blueprint`](https://github.com/Felipelondonoliquid33/ai-enablement-nexus-blueprint)** | Enterprise AI Enablement | AI course auditor (~40 courses), Nexus REST automation, Azure AI Foundry (-60% queries). |
 | **[`pacifista-digital-recovery-case-study`](https://github.com/Felipelondonoliquid33/pacifista-digital-recovery-case-study)** | Crisis Delivery | 4,229 publications restored, searchable Memory Center, 11 newsroom guides. |
